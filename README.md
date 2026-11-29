@@ -1,16 +1,32 @@
-# React + Vite
+# Sana Nahvi: Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Source code for my personal academic website: **https://snnahvi.github.io**
 
-Currently, two official plugins are available:
+I'm an M.S. student in Human-Centered Computing at UMBC. My research focuses on HCI, aging in place, and accessible, participatory design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About the site
 
-## React Compiler
+- Built with React and Vite, published with GitHub Pages
+- Designed for accessibility (WCAG 2.2 AA): light, dark, and reading themes, adjustable text size, high contrast, and reduced motion
+- Works on phones, tablets, and computers, and prints cleanly
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Where the content lives
 
-## Expanding the ESLint configuration
+| What | File |
+| --- | --- |
+| Name, links, bio, research areas | `src/content/profile.js` |
+| Academic journey | `src/content/journey.js` |
+| Project cards | `src/content/projects.js` |
+| Project pages | `src/content/projects/*.md` |
+| Publications | `src/content/publications.js` |
+| Teaching, awards, experience, news | `src/content/experience.js` |
+| Colors and fonts | `src/styles/tokens.css` |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run it locally
+
+```
+npm install
+npm run dev
+```
+
+Every push to `main` builds and publishes the site through `.github/workflows/deploy.yml`.
