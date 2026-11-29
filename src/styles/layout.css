@@ -38,3 +38,25 @@ html[data-motion="standard"] {
 	max-width: 640px;
 	padding-top: 40px;
 }
+
+/* The main area receives focus from "Back to top"; no outline needed there */
+.site__main:focus {
+	outline: none;
+}
+
+/* Short fade when moving to another page (off when motion is reduced) */
+.page-fade {
+	animation: page-fade-in 0.22s ease-out;
+}
+
+@keyframes page-fade-in {
+	from {
+		opacity: 0;
+		transform: translateY(6px);
+	}
+
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
