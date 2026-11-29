@@ -1,6 +1,6 @@
 import { useLocation } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faEnvelope, faGraduationCap } from "@fortawesome/free-solid-svg-icons";
+import { faGraduationCap } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 import { profile } from "../content/profile";
@@ -14,7 +14,7 @@ const LINKS = [
 	{ label: "GitHub", href: profile.links.github, icon: faGithub },
 ];
 
-// Navy sidebar: photo, name, links, email, and research areas.
+// Navy sidebar: photo, name, links, email (with a copy button), and research areas.
 // On phones it becomes a compact header at the top of the page.
 function Sidebar() {
 	// Your name is the main heading on the homepage only;
@@ -50,11 +50,6 @@ function Sidebar() {
 							</a>
 						</li>
 					))}
-					<li>
-						<a className="sidebar__icon" href={`mailto:${profile.email}`} aria-label={`Email ${profile.email}`}>
-							<FontAwesomeIcon icon={faEnvelope} />
-						</a>
-					</li>
 				</ul>
 
 				<CopyEmail email={profile.email} />
