@@ -22,8 +22,13 @@
 	}
 }
 
-
 /* Smooth scrolling when a menu link is clicked (turned off by reduced motion) */
 html {
 	scroll-behavior: smooth;
+}
+
+/* Page not found */
+.not-found {
+	max-width: 640px;
+	padding-top: 40px;
 }

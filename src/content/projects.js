@@ -1,5 +1,6 @@
 // Projects shown as cards. "short" is the name used on the research map.
-// "themes" links each project to the map; "slug" gives it its own page.
+// "themes" links each project to the map.
+// "slug" gives a project its own page, written in content/projects/<slug>.md
 export const projects = [
 	{
 		title: "Co-designing social support for aging in place",
@@ -41,6 +42,7 @@ export const projects = [
 		when: "2022–23",
 		themes: ["safety"],
 		slug: "road-safety-game",
+		updated: "December 2025",
 	},
 	{
 		title: "White matter hyperintensity analysis",
@@ -61,6 +63,7 @@ export const projects = [
 		when: "2025",
 		themes: [],
 		slug: "notebooklm-redesign",
+		updated: "December 2025",
 	},
 	{
 		title: "A heuristic critique of Zara's website",
@@ -71,6 +74,7 @@ export const projects = [
 		when: "2025",
 		themes: [],
 		slug: "zara-redesign",
+		updated: "December 2025",
 	},
 ];
 

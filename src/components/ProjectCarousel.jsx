@@ -1,4 +1,5 @@
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faChevronLeft, faChevronRight } from "@fortawesome/free-solid-svg-icons";
 
@@ -42,9 +43,9 @@ function ProjectCarousel() {
 					return (
 						<li key={project.title} className="carousel__card">
 							{project.slug ? (
-								<a className="carousel__link" href={`/projects/${project.slug}`}>
+								<Link className="carousel__link" to={`/projects/${project.slug}`}>
 									{card}
-								</a>
+								</Link>
 							) : (
 								card
 							)}

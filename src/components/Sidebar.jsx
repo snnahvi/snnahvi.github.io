@@ -1,3 +1,4 @@
+import { useLocation } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEnvelope, faGraduationCap } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
@@ -16,6 +17,11 @@ const LINKS = [
 // Navy sidebar: photo, name, links, email, and research areas.
 // On phones it becomes a compact header at the top of the page.
 function Sidebar() {
+	// Your name is the main heading on the homepage only;
+	// project pages use the project title as their main heading
+	const { pathname } = useLocation();
+	const NameTag = pathname === "/" ? "h1" : "p";
+
 	return (
 		<aside className="sidebar">
 			<NetworkBackground />
@@ -24,7 +30,7 @@ function Sidebar() {
 				<div className="sidebar__identity">
 					<img className="sidebar__photo" src={profile.photo} alt={profile.name} />
 					<div>
-						<h1 className="sidebar__name">{profile.name}</h1>
+						<NameTag className="sidebar__name">{profile.name}</NameTag>
 						<p className="sidebar__role">
 							{profile.role} @ {profile.affiliation}
 						</p>
