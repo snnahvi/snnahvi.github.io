@@ -1,0 +1,27 @@
+.publications__group+.publications__group {
+    margin-top: 22px;
+}
+
+.publications__heading {
+    margin: 0 0 6px;
+    font-size: 1.0625rem;
+}
+
+.publications__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.publications__list li {
+    max-width: 70ch;
+    line-height: 1.7;
+}
+
+.publications__list li+li {
+    margin-top: 10px;
+}
+
+.publications__list strong {
+    color: var(--color-heading);
+}

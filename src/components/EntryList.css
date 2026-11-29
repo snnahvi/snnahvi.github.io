@@ -1,0 +1,16 @@
+.entry-list {
+    list-style: none;
+}
+
+.entry-list li+li {
+    margin-top: 18px;
+}
+
+.entry-list__title {
+    margin: 0 0 2px;
+    font-size: 1.0625rem;
+}
+
+.section__quote .entry-list__details {
+    color: var(--color-muted);
+}

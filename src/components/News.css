@@ -1,0 +1,18 @@
+.news {
+    list-style: none;
+}
+
+.news li {
+    max-width: 70ch;
+    line-height: 1.7;
+}
+
+.news li+li {
+    margin-top: 10px;
+}
+
+.news__when {
+    margin-right: 6px;
+    color: var(--color-heading);
+    font-family: var(--font-display);
+}
