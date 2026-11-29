@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 import About from "../components/About";
+import AccessibilityMenu from "../components/AccessibilityMenu";
 import Journey from "../components/Journey";
 import News from "../components/News";
 import Projects from "../components/Projects";
@@ -23,7 +24,9 @@ function Home() {
 
 	return (
 		<>
-			<SectionNav />
+			<SectionNav>
+				<AccessibilityMenu />
+			</SectionNav>
 			<About />
 			<Journey />
 			<Projects />

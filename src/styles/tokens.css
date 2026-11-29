@@ -1,19 +1,15 @@
-/*
-  Design tokens: every color, font, and size the site uses.
-  To change the look of the site, change values here, not in components.
-*/
+/* Design tokens: every color, font, and corner size used on the site.
+   Change a value here and it changes everywhere. */
 
+/* Light theme (the default) */
 :root {
-	/* Fonts */
 	--font-display: "Inter", system-ui, sans-serif;
 	--font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
 
-	/* Shape */
 	--radius-sm: 6px;
 	--radius-md: 10px;
 	--radius-pill: 999px;
 
-	/* Light theme (default) */
 	--color-page: #f8fafc;
 	--color-surface: #ffffff;
 	--color-surface-muted: #e2e8f0;
@@ -23,17 +19,18 @@
 	--color-label: #5b6b82;
 	--color-border: #cbd5e1;
 	--color-line: #dde3ec;
-	--color-accent: #a3124f;
+	--color-accent: #a3124f; /* raspberry */
 	--color-accent-soft: #fbe4ee;
 	--color-focus: #a3124f;
 
-	/* Sidebar: the same navy in every theme */
+	/* The sidebar stays navy in every theme */
 	--color-sidebar: #1b2a4a;
 	--color-sidebar-text: #cbd5e1;
 	--color-sidebar-pill: #2c3d63;
 	--color-sidebar-accent: #f4a6b8;
 }
 
+/* Dark theme */
 [data-theme="dark"] {
 	--color-page: #0e1424;
 	--color-surface: #131c31;
@@ -49,6 +46,7 @@
 	--color-focus: #f4a6b8;
 }
 
+/* Reading theme: warm paper colors, easier for long reading */
 [data-theme="reading"] {
 	--color-page: #f6f0e4;
 	--color-surface: #fffbf3;
@@ -62,4 +60,42 @@
 	--color-accent: #92103f;
 	--color-accent-soft: #f3dde0;
 	--color-focus: #92103f;
+}
+
+/* High contrast: darker text and stronger lines, in each theme */
+[data-contrast="high"] {
+	--color-heading: #000000;
+	--color-text: #0f172a;
+	--color-muted: #1e293b;
+	--color-label: #1e293b;
+	--color-border: #334155;
+	--color-line: #64748b;
+	--color-accent: #85093c;
+	--color-focus: #85093c;
+	--color-sidebar: #0b1427;
+	--color-sidebar-text: #f1f5f9;
+}
+
+[data-theme="dark"][data-contrast="high"] {
+	--color-page: #000000;
+	--color-surface: #0b0f19;
+	--color-heading: #ffffff;
+	--color-text: #ffffff;
+	--color-muted: #e2e8f0;
+	--color-label: #e2e8f0;
+	--color-border: #cbd5e1;
+	--color-line: #94a3b8;
+	--color-accent: #ffc4d3;
+	--color-focus: #ffc4d3;
+}
+
+[data-theme="reading"][data-contrast="high"] {
+	--color-heading: #000000;
+	--color-text: #1a140c;
+	--color-muted: #2a2218;
+	--color-label: #2a2218;
+	--color-border: #6b5b45;
+	--color-line: #8a7a5e;
+	--color-accent: #6e0a31;
+	--color-focus: #6e0a31;
 }

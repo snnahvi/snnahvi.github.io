@@ -1,0 +1,181 @@
+.a11y {
+	position: relative;
+	flex: 0 0 auto;
+}
+
+/* The round button in the top menu */
+.a11y__toggle {
+	display: grid;
+	place-items: center;
+	width: 44px;
+	height: 44px;
+	border: 1px solid var(--color-border);
+	border-radius: 50%;
+	background: var(--color-surface);
+	color: var(--color-heading);
+	font-size: 1.25rem;
+	cursor: pointer;
+}
+
+.a11y__toggle:hover,
+.a11y__toggle[aria-expanded="true"] {
+	border-color: var(--color-accent);
+	color: var(--color-accent);
+}
+
+/* The panel that opens below it */
+.a11y__panel {
+	position: absolute;
+	top: calc(100% + 8px);
+	right: 0;
+	z-index: 30;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	width: min(320px, calc(100vw - 24px));
+	padding: 18px;
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-md);
+	background: var(--color-surface);
+	box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
+}
+
+.a11y__panel[hidden] {
+	display: none;
+}
+
+.a11y__group {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.a11y__group legend {
+	margin-bottom: 8px;
+	padding: 0;
+	color: var(--color-heading);
+	font-family: var(--font-display);
+	font-size: 0.875rem;
+	font-weight: 700;
+}
+
+/* Segmented choices (theme and text size) */
+.a11y__options {
+	display: flex;
+	padding: 3px;
+	border-radius: var(--radius-md);
+	background: var(--color-surface-muted);
+}
+
+.a11y__option {
+	position: relative;
+	flex: 1 1 0;
+}
+
+.a11y__option input {
+	position: absolute;
+	inset: 0;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.a11y__option > span {
+	display: grid;
+	place-items: center;
+	min-height: 40px;
+	padding: 0 6px;
+	border-radius: var(--radius-sm);
+	color: var(--color-text);
+	font-family: var(--font-display);
+	font-size: 0.8125rem;
+	font-weight: 700;
+}
+
+.a11y__option input:checked + span {
+	background: var(--color-surface);
+	color: var(--color-accent);
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.15);
+}
+
+.a11y__option input:focus-visible + span {
+	outline: 3px solid var(--color-focus);
+	outline-offset: 1px;
+}
+
+/* The three "A"s get bigger, like the sizes they set */
+.a11y__option--normal > span {
+	font-size: 0.875rem;
+}
+
+.a11y__option--large > span {
+	font-size: 1.0625rem;
+}
+
+.a11y__option--larger > span {
+	font-size: 1.3125rem;
+}
+
+/* On/off switches */
+.a11y__switch {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	min-height: 44px;
+	color: var(--color-heading);
+	font-family: var(--font-display);
+	font-size: 0.875rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.a11y__switch input {
+	position: relative;
+	flex: 0 0 auto;
+	width: 46px;
+	height: 26px;
+	margin: 0;
+	border: 2px solid var(--color-muted);
+	border-radius: var(--radius-pill);
+	background: var(--color-surface-muted);
+	appearance: none;
+	cursor: pointer;
+	transition: background 0.15s, border-color 0.15s;
+}
+
+.a11y__switch input::before {
+	content: "";
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: var(--color-muted);
+	transition: transform 0.15s, background 0.15s;
+}
+
+.a11y__switch input:checked {
+	border-color: var(--color-accent);
+	background: var(--color-accent);
+}
+
+.a11y__switch input:checked::before {
+	background: var(--color-surface);
+	transform: translateX(20px);
+}
+
+.a11y__reset {
+	align-self: flex-start;
+	min-height: 44px;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--color-accent);
+	font: inherit;
+	font-size: 0.9375rem;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	cursor: pointer;
+}

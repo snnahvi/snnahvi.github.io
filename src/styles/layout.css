@@ -22,8 +22,14 @@
 	}
 }
 
-/* Smooth scrolling when a menu link is clicked (turned off by reduced motion) */
-html {
+/* Smooth scrolling when a menu link is clicked, unless motion is reduced */
+@media (prefers-reduced-motion: no-preference) {
+	html:not([data-motion="reduce"]) {
+		scroll-behavior: smooth;
+	}
+}
+
+html[data-motion="standard"] {
 	scroll-behavior: smooth;
 }
 
