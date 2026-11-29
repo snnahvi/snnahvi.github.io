@@ -185,17 +185,12 @@
 
 	.sidebar__interests {
 		flex-direction: row;
+		flex-wrap: wrap;
 		max-width: none;
-		margin: 0 -20px;
-		padding: 0 20px 4px;
-		overflow-x: auto;
-		scrollbar-width: none;
-		mask-image: linear-gradient(to right, #000 85%, transparent);
 	}
 
 	.sidebar__interests li {
-		flex: 0 0 auto;
-		white-space: nowrap;
+		padding: 6px 12px;
 	}
 
 	.sidebar__footer {

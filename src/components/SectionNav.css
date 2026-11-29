@@ -54,7 +54,8 @@
 		overflow-x: auto;
 		scrollbar-width: none;
 		padding-right: 24px;
-		mask-image: linear-gradient(to right, #000 85%, transparent);
+		padding-left: 12px;
+		mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent);
 	}
 
 	.section-nav__link {

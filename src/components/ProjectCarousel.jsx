@@ -26,7 +26,7 @@ function ProjectCarousel() {
 				</button>
 			</div>
 
-			<ul className="carousel__track" ref={trackRef}>
+			<ul className="carousel__track" ref={trackRef} tabIndex={0} aria-label="Project cards, scroll sideways for more">
 				{projects.map((project) => {
 					const card = (
 						<>

@@ -43,12 +43,12 @@ function SectionNav({ children }) {
 		};
 	}, []);
 
-	// On phones the menu scrolls sideways: keep the active link in view
+	// On phones the menu scrolls sideways: keep the active link in the middle
 	useEffect(() => {
 		const list = listRef.current;
 		const link = list.querySelector('[aria-current="true"]');
 		if (!link || list.scrollWidth <= list.clientWidth) return;
-		const left = link.offsetLeft - list.offsetLeft - 16;
+		const left = link.offsetLeft - list.offsetLeft - (list.clientWidth - link.offsetWidth) / 2;
 		list.scrollTo({ left, behavior: "smooth" });
 	}, [active]);
 

@@ -35,3 +35,11 @@
 	border-color: var(--color-sidebar-accent);
 	color: var(--color-sidebar-accent);
 }
+
+/* Phones: a bigger button that is easier to tap */
+@media (max-width: 860px) {
+	.copy-email button {
+		min-height: 44px;
+		padding: 4px 16px;
+	}
+}
