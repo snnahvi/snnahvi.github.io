@@ -20,8 +20,9 @@ export const profile = {
 		"Participatory & Co-Design",
 	],
 	about: [
-		"I'm an M.S. student in Human-Centered Computing at the University of Maryland, Baltimore County. I design technology with older adults, not only for them. Using participatory and co-design methods, I study how technology can support older adults' social connection, health, and quality of life.",
-		"In the CARE Lab with Dr. Tera Reynolds, my thesis co-designs a social support system with older adults aging in place. In the Entangled Ecologies Lab with Dr. Fiona Bell, I'm first author on a project on sustainable materials for 3D printing. Before HCC, I earned a B.S. in Computer Engineering and worked on MRI image analysis at the University of Kentucky.",
+		"I'm a master's student in Human-Centered Computing at UMBC, and my background is in computer engineering. What has always driven me is a simple question: how can technology make people's daily lives a little better?",
+		"Talking with people in my own community, I kept noticing that older adults often face the most challenges, and that well-designed technology could really help them. So right now I'm working on a project with older adults, not just for them, and I hope it makes a real difference in their lives.",
+		"In the long run, I want to use technology to help people of all ages, from children and young people to adults and older adults.",
 	],
 	updated: "November 2026",
 };
