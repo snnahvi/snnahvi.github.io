@@ -28,16 +28,7 @@ export const projects = [
 		when: "2026",
 		themes: ["sustainability"],
 	},
-	{
-		title: "Security in digital health",
-		short: "Digital health security",
-		tag: "Paper in preparation",
-		image: "/images/covers/security.svg",
-		alt: "",
-		where: "CARE Lab, UMBC",
-		when: "2026",
-		themes: ["health", "safety"],
-	},
+
 	{
 		title: "Serious game for children's road safety",
 		short: "Road safety serious game",
