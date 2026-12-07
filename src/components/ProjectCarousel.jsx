@@ -51,10 +51,14 @@ function ProjectCarousel() {
 							)}
 							{project.credit && (
 								<p className="carousel__credit">
-									Photo:{" "}
-									<a href={project.credit.url} target="_blank" rel="noreferrer">
-										{project.credit.name}
-									</a>
+									{project.credit.label ?? "Photo"}:{" "}
+									{project.credit.url ? (
+										<a href={project.credit.url} target="_blank" rel="noreferrer">
+											{project.credit.name}
+										</a>
+									) : (
+										project.credit.name
+									)}
 								</p>
 							)}
 						</li>

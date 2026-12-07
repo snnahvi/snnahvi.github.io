@@ -1,7 +1,8 @@
 // Projects shown as cards. "short" is the name used on the research map.
 // "themes" links each project to the map.
 // "slug" gives a project its own page, written in content/projects/<slug>.md
-// "credit" names the source of a cover photo that isn't yours
+// "credit" names the source of a cover image that isn't your own photo:
+//   label (optional, "Photo" if left out), name, and url (optional)
 export const projects = [
 	{
 		title: "Co-designing social support for aging in place",
@@ -21,8 +22,12 @@ export const projects = [
 		title: "Sustainable 3D printing materials",
 		short: "Sustainable 3D printing",
 		tag: "Audience Choice Award",
-		image: "/images/covers/materials.svg",
-		alt: "",
+		image: "/images/covers/materials.jpg",
+		alt: "Three students at a workshop table weigh, mix, and hand-extrude biomaterial paste made from eggshells, coffee grounds, sourdough, and orange peel, next to a paste 3D printer printing a coiled shape",
+		credit: {
+			label: "Image",
+			name: "AI-assisted, based on workshop photos",
+		},
 		where: "Entangled Ecologies Lab, UMBC",
 		when: "2026",
 		themes: ["sustainability"],
