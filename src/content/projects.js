@@ -24,10 +24,6 @@ export const projects = [
 		tag: "Audience Choice Award",
 		image: "/images/covers/materials.jpg",
 		alt: "Three students at a workshop table weigh, mix, and hand-extrude biomaterial paste made from eggshells, coffee grounds, sourdough, and orange peel, next to a paste 3D printer printing a coiled shape",
-		credit: {
-			label: "Image",
-			name: "AI-assisted, based on workshop photos",
-		},
 		where: "Entangled Ecologies Lab, UMBC",
 		when: "2026",
 		themes: ["sustainability"],
