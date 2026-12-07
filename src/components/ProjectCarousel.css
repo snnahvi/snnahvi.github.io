@@ -90,6 +90,21 @@
 	font-size: 0.8125rem;
 }
 
+/* Source of a cover photo that isn't mine */
+.carousel__credit {
+	margin: 4px 0 0;
+	color: var(--color-label);
+	font-size: 0.75rem;
+}
+
+.carousel__credit a {
+	color: inherit;
+}
+
+.carousel__credit a:hover {
+	color: var(--color-accent);
+}
+
 /* Dim bright photos a little on the dark theme */
 [data-theme="dark"] .carousel__image {
 	filter: brightness(0.88);

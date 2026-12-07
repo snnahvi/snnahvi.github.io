@@ -49,6 +49,14 @@ function ProjectCarousel() {
 							) : (
 								card
 							)}
+							{project.credit && (
+								<p className="carousel__credit">
+									Photo:{" "}
+									<a href={project.credit.url} target="_blank" rel="noreferrer">
+										{project.credit.name}
+									</a>
+								</p>
+							)}
 						</li>
 					);
 				})}

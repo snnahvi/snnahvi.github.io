@@ -1,13 +1,18 @@
 // Projects shown as cards. "short" is the name used on the research map.
 // "themes" links each project to the map.
 // "slug" gives a project its own page, written in content/projects/<slug>.md
+// "credit" names the source of a cover photo that isn't yours
 export const projects = [
 	{
 		title: "Co-designing social support for aging in place",
 		short: "Social support co-design",
 		tag: "Master's thesis",
-		image: "/images/covers/thesis.svg",
-		alt: "",
+		image: "/images/covers/thesis.jpg",
+		alt: "Older adults' hands working together on a printed sheet, one pointing and one writing",
+		credit: {
+			name: "Age Cymru on Unsplash",
+			url: "https://unsplash.com/photos/three-older-adults-are-looking-at-a-paper-hqq2aIEURNA",
+		},
 		where: "CARE Lab, UMBC",
 		when: "2026",
 		themes: ["aging"],
