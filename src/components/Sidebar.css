@@ -30,12 +30,16 @@
 	overflow-y: auto;
 }
 
+/* Landscape photo with rounded corners, so the scenery shows too */
 .sidebar__photo {
-	width: 128px;
-	height: 128px;
+	width: 100%;
+	max-width: 232px;
+	height: auto;
+	aspect-ratio: 4 / 3;
 	margin: 0 auto 20px;
-	border-radius: 50%;
+	border-radius: 16px;
 	object-fit: cover;
+	object-position: center 45%;
 	box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
 }
 
@@ -154,11 +158,16 @@
 		gap: 16px;
 	}
 
+	/* Phones: a smaller square crop that keeps the face in view */
 	.sidebar__photo {
-		width: 76px;
-		height: 76px;
+		width: 96px;
+		max-width: none;
+		height: 96px;
+		aspect-ratio: auto;
 		margin: 0;
 		flex: 0 0 auto;
+		border-radius: 14px;
+		object-position: 12% 45%;
 	}
 
 	.sidebar__name {
