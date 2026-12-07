@@ -1,4 +1,8 @@
 // Publications. Wrap your name in ** ** to show it in bold.
+// Optional for each item:
+//   link:   the paper online (shown as "Paper")
+//   poster: a poster PDF in public/papers (shown as "Poster (PDF)")
+//   award:  an award it received (shown as a badge)
 export const publications = [
 	{
 		group: "Published",
@@ -17,16 +21,13 @@ export const publications = [
 		group: "Posters",
 		items: [
 			{
-				text: "**Nahvi, S.** and Bell, F. Student-Driven Sustainable Material Innovation for 3D Printing. *UMBC IS Research Showcase 2026.* Audience Choice Award. Full paper in preparation.",
+				text: "**Nahvi, S.** and Bell, F. Student-Driven Sustainable Material Innovation for 3D Printing. *UMBC IS Research Showcase 2026*; also presented at the *UMBC Provost's Teaching & Learning Symposium 2026.* Full paper in preparation.",
+				poster: "/papers/poster-3d-printing.pdf",
 			},
 		],
 	},
 	{
 		group: "In Preparation",
-		items: [
-			{
-				text: "A paper on digital health security for patients with complex care needs, with Z. Balogun, D. Kariuki, E. Rafin, and T. Reynolds.",
-			},
-		],
+		items: [{ text: "A paper on digital health security for patients with complex care needs, with Z. Balogun, D. Kariuki, E. Rafin, and T. Reynolds." }],
 	},
 ];

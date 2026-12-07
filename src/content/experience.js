@@ -20,7 +20,14 @@ export const experience = [
 ];
 
 export const news = [
-	{ when: "Nov 2026", text: "Our poster with Dr. Fiona Bell on sustainable 3D printing materials won the Audience Choice Award at the UMBC IS Research Showcase." },
+	{
+		when: "Nov 2026",
+		text: "Our poster with Dr. Fiona Bell on sustainable 3D printing materials won the Audience Choice Award at the UMBC IS Research Showcase.",
+		images: [
+			{ src: "/images/news/award-certificate.jpg", alt: "Audience Choice Award certificate from the UMBC IS Research Showcase 2026, presented to Sana Nahvi" },
+		],
+	},
+	{ when: "Oct 2026", text: "Presented our sustainable 3D printing poster at the UMBC Provost's Teaching & Learning Symposium." },
 	{ when: "Aug 2026", text: "Started my master's thesis in the CARE Lab with Dr. Tera Reynolds on co-designing social support with older adults aging in place." },
 	{ when: "May 2026", text: "Joined CISAAD at UMBC as a web developer, working with Dr. Anita Komlodi." },
 	{ when: "Feb 2026", text: "Joined the Entangled Ecologies Lab at UMBC to work on sustainable material innovation for 3D printing." },
